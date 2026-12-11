@@ -1,3 +1,1 @@
-# Emily Jones
-
-## This is where a few of my projects will be stored.
+# Downloads for Python notebook GIS projects
