@@ -1,5 +1,4 @@
 Step 1 - 
-Create a new notebook in the Week_8\problem1 folder.
 Import the two modules that you need:
 import `matplotlib.pyplot` as `plt`
 import `arcpy`
